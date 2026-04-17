@@ -1,0 +1,19 @@
+
+===========================================================
+INSTRUÇÕES IMPORTANTES PARA O DEPLOY NA VERCEL
+===========================================================
+
+Para evitar o erro 404, siga estes passos EXATAMENTE:
+
+1. Extraia o conteúdo deste arquivo ZIP em uma pasta no seu computador.
+2. No seu GitHub, crie um novo repositório ou limpe um existente.
+3. Suba os ARQUIVOS que você extraiu diretamente para a raiz do repositório.
+   ⚠️ IMPORTANTE: O arquivo "package.json" deve estar na raiz do GitHub.
+   NÃO suba uma pasta contendo os arquivos; suba os arquivos soltos.
+
+4. Na Vercel, importe este repositório.
+5. Deixe as configurações de "Framework Preset" como Next.js (já é o padrão).
+6. Clique em "Deploy".
+
+Pronto! Seu site estará online em menos de 2 minutos.
+===========================================================
